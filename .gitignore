@@ -136,3 +136,5 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+Assets/Editor/Migration/com.ptc.vuforia.engine-11.4.4.tgz
+Assets/Editor/Migration/com.ptc.vuforia.engine-11.4.4.tgz.meta

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="heritage" size="500.000000 262.500000" />
+    <ImageTarget name="bidayuh" size="500.000000 281.250000" />
+  </Tracking>
+</QCARConfig>
