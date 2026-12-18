@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/GeoparkNavigation.unity
+    guid: a2551e1b7245c914cbcc180abf00dbc7
+  - enabled: 1
     path: Assets/Scenes/SplashScreen.unity
     guid: a4c3ef7a3a972f64eb1d83594e8210e3
   - enabled: 1
