@@ -207,7 +207,15 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[2].m_Arguments.m_ObjectArgumentAssemblyTypeName
       value: UnityEngine.Object, UnityEngine
       objectReference: {fileID: 0}
+    - target: {fileID: 4300145734148988185, guid: e88f54f457f551d43a9785cc5bd3a960, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4394625240884756280, guid: e88f54f457f551d43a9785cc5bd3a960, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5743041589208960208, guid: e88f54f457f551d43a9785cc5bd3a960, type: 3}
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
@@ -289,6 +297,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7457129450992446810, guid: e88f54f457f551d43a9785cc5bd3a960, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7798717043380428000, guid: e88f54f457f551d43a9785cc5bd3a960, type: 3}
+      propertyPath: m_PresetInfoIsWorld
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8271190551150701045, guid: e88f54f457f551d43a9785cc5bd3a960, type: 3}
@@ -769,11 +781,6 @@ PrefabInstance:
 --- !u!4 &151864708 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1381146806433304992, guid: bff06dba4efeba4438f4fb268112359b, type: 3}
-  m_PrefabInstance: {fileID: 151864707}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &151864709 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 3410796695381818409, guid: bff06dba4efeba4438f4fb268112359b, type: 3}
   m_PrefabInstance: {fileID: 151864707}
   m_PrefabAsset: {fileID: 0}
 --- !u!1 &203844586
@@ -1493,6 +1500,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 651350582}
   m_CullTransparentMesh: 1
+--- !u!1 &678123004
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 678123006}
+  - component: {fileID: 678123005}
+  m_Layer: 0
+  m_Name: MountSantubongNavigationManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &678123005
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 678123004}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36ff4c5ee28d3a145b84b4dcbb27f26f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BackToGeoparkMap
+--- !u!4 &678123006
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 678123004}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 179.82324, y: 869.01776, z: 425.21243}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &823536692 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5743041589208960208, guid: e88f54f457f551d43a9785cc5bd3a960, type: 3}
@@ -2907,10 +2958,10 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 823536692}
-        m_TargetAssemblyTypeName: UnityEngine.GameObject, UnityEngine
-        m_MethodName: SetActive
-        m_Mode: 6
+      - m_Target: {fileID: 678123005}
+        m_TargetAssemblyTypeName: BackToGeoparkMap, Assembly-CSharp
+        m_MethodName: ReturnToMap
+        m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
           m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
@@ -3177,8 +3228,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9e80baf3e8f8a1748b8840964eaecb89, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HornbillTapInteraction
-  infoPanel: {fileID: 35972717}
-  hornbill: {fileID: 151864709}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -3188,3 +3237,4 @@ SceneRoots:
   - {fileID: 2140891937}
   - {fileID: 35972716}
   - {fileID: 435764076}
+  - {fileID: 678123006}
