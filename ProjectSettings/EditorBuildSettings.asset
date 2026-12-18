@@ -5,10 +5,10 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes:
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/SplashScreen.unity
     guid: a4c3ef7a3a972f64eb1d83594e8210e3
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/MainMenu.unity
     guid: 03882406b39b1b440b37eb26ed7ccbc1
   - enabled: 1
@@ -17,19 +17,19 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ARScanner.unity
     guid: 3937a043db7661444852e4fde93a0450
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/GeologicalScene1.unity
     guid: 4e9529d89d9f96f478b3711db31c22d5
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/GeologicalScene2.unity
     guid: 7149c5e206c6897408049795555bcbea
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/BiologicalScene.unity
     guid: 123170c7272334243b8760a7d844ea9f
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/CulturalScene.unity
     guid: 890d18448aef921498a066f35fd0401c
-  - enabled: 0
+  - enabled: 1
     path: Assets/Scenes/FifthGeositeScene.unity
     guid: 7846981d9a2705547956d64ec02d0cec
   - enabled: 1
