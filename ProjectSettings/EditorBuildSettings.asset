@@ -6,9 +6,6 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
-    path: Assets/Scenes/GeoparkNavigation.unity
-    guid: a2551e1b7245c914cbcc180abf00dbc7
-  - enabled: 1
     path: Assets/Scenes/SplashScreen.unity
     guid: a4c3ef7a3a972f64eb1d83594e8210e3
   - enabled: 1
@@ -17,6 +14,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/ARScanner.unity
     guid: 3937a043db7661444852e4fde93a0450
+  - enabled: 1
+    path: Assets/Scenes/GeoparkNavigation.unity
+    guid: a2551e1b7245c914cbcc180abf00dbc7
   - enabled: 1
     path: Assets/Scenes/GeologicalScene1.unity
     guid: 4e9529d89d9f96f478b3711db31c22d5
